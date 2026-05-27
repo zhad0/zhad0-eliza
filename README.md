@@ -1,6 +1,6 @@
 # @zhad0/eliza-plugin
 
-[![Status](https://img.shields.io/badge/status-live-00d26a.svg)](https://zhad0.io) [![npm](https://img.shields.io/npm/v/@zhad0/eliza-plugin.svg)](https://www.npmjs.com/package/@zhad0/eliza-plugin) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-live-00d26a.svg)](https://zhad0.io) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![npm: coming](https://img.shields.io/badge/npm-coming__soon-gray.svg)](https://github.com/zhad0/zhad0-eliza)
 
 ZHAD0 Protocol plugin for [ElizaOS](https://github.com/elizaOS/eliza) — privacy-preserving intent submission for AI agents on Base L2.
 
